@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<!-- 
+    This is the main HTML file for our website.
+    HTML (HyperText Markup Language) is the standard language for creating web pages.
+    It defines the structure and content of the page.
+-->
+<html lang="en">
+<head>
+    <!-- 
+        The <head> section contains metadata about the document.
+        This information is not displayed on the page itself.
+    -->
+    <meta charset="UTF-8">
+    <!-- 
+        charset="UTF-8" tells the browser to use UTF-8 character encoding.
+        This ensures special characters display correctly.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 
+        The viewport meta tag makes the page responsive.
+        It tells mobile browsers to use the device width and scale properly.
+    -->
+    <meta name="description" content="Sri Annapoorneshwari Enterprises - Your reliable B2B grocery wholesale partner for daily essentials, staples, and food supplies">
+    <!-- 
+        Meta description helps with SEO (Search Engine Optimization).
+        It provides a brief description of the page for search engines.
+    -->
+    <title>Sri Annapoorneshwari Enterprises - B2B Grocery Wholesale Supplier</title>
+    <!-- 
+        The <title> tag sets the text that appears in the browser tab.
+    -->
+    
+    <!-- 
+        Link to our external CSS file for styling.
+        The href attribute points to the location of the CSS file.
+    -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 
+        The <body> tag contains all the visible content of the webpage.
+        Everything you see on the page goes inside the body.
+    -->
+    
+    <!-- 
+        NAVBAR SECTION
+        The navigation bar appears at the top of the page.
+        It helps users navigate to different sections of the website.
+    -->
+    <nav class="navbar">
+        <!-- 
+            <nav> is a semantic HTML5 element that represents navigation.
+            Semantic elements help describe the meaning of the content.
+        -->
+        <div class="container">
+            <!-- 
+                The container class is used to center content and set max-width.
+                This is a common pattern in web design.
+            -->
+            <div class="nav-brand">
+                <!-- 
+                    This div contains the logo/brand name.
+                    It's typically placed on the left side of the navbar.
+                -->
+                <a href="#home">Sri Annapoorneshwari Enterprises</a>
+            </div>
+            
+            <!-- 
+                Navigation menu items.
+                These are links that users can click to navigate.
+            -->
+            <ul class="nav-menu">
+                <!-- 
+                    <ul> stands for "unordered list" - creates a bulleted list.
+                    We'll style it to display horizontally in CSS.
+                -->
+                <li><a href="#home">Home</a></li>
+                <!-- 
+                    <li> stands for "list item" - each item in the list.
+                    The <a> tag creates a hyperlink.
+                    href="#home" links to an element with id="home" on the same page.
+                -->
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <!-- 
+                Mobile menu button (hamburger icon).
+                This will be visible only on mobile devices.
+            -->
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <!-- 
+                    aria-label provides an accessible name for screen readers.
+                    This improves accessibility for users with disabilities.
+                -->
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- 
+        HERO SECTION
+        The hero section is the large, eye-catching area at the top of the page.
+        It's usually the first thing visitors see and contains the main message.
+    -->
+    <section id="home" class="hero">
+        <!-- 
+            <section> is a semantic HTML5 element that groups related content.
+            id="home" allows us to link to this section from the navbar.
+        -->
+        <div class="container">
+            <div class="hero-content">
+                <!-- 
+                    This div contains the main content of the hero section.
+                -->
+                <h1 class="hero-title">Sri Annapoorneshwari Enterprises</h1>
+                <!-- 
+                    <h1> is the main heading - there should only be one per page.
+                    It's the most important heading and helps with SEO.
+                -->
+                <p class="hero-subtitle">
+                    <!-- 
+                        <p> stands for "paragraph" - used for regular text content.
+                    -->
+                    Your Reliable B2B Grocery Wholesale Partner
+                </p>
+                <p class="hero-description">
+                    Your reliable B2B grocery wholesale partner for daily essentials, staples, and food supplies—delivering quality, value, and consistency to retailers, hotels, restaurants, and institutions.
+                </p>
+                
+                <!-- 
+                    Call-to-action buttons.
+                    These encourage users to take action (like "Get Started").
+                -->
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">Our Services</a>
+                    <!-- 
+                        btn and btn-primary are CSS classes for styling.
+                        We'll define these in our CSS file.
+                    -->
+                    <a href="#contact" class="btn btn-secondary">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 
+        ABOUT SECTION
+        A simple section to demonstrate page structure.
+    -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Us</h2>
+            <!-- 
+                <h2> is a secondary heading, less important than <h1>.
+            -->
+            <p>
+                We are a trusted B2B grocery wholesale supplier, catering to businesses with a complete range of daily grocery and essential food products. We serve retailers, supermarkets, hotels, restaurants, caterers, hostels, and institutions, ensuring consistent quality, competitive pricing, and reliable supply.
+            </p>
+            <p>
+                Our product portfolio includes staples, pulses, rice, flour, spices, edible oils, dry fruits, packaged foods, and daily essentials, sourced from dependable producers and brands. With a strong focus on bulk supply, timely delivery, and transparent pricing, we help businesses run smoothly without supply interruptions.
+            </p>
+            <p>
+                Whether you are a small retailer or a large commercial kitchen, we provide scalable procurement solutions tailored to your business needs.
+            </p>
+        </div>
+    </section>
+    
+    <!-- 
+        SERVICES SECTION
+        Another example section.
+    -->
+    <section id="services" class="section section-alt">
+        <!-- 
+            section-alt is a custom class for alternating section backgrounds.
+        -->
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <!-- 
+                    We'll create a grid layout for services in CSS.
+                -->
+                <div class="service-item">
+                    <h3>Wholesale Grocery Supply</h3>
+                    <p>Bulk supply of daily grocery essentials for retailers, hotels, restaurants, and institutions.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Complete B2B Product Range</h3>
+                    <p>Staples, pulses, rice, flour, spices, oils, dry fruits, and packaged foods—all in one place.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Bulk Orders & Competitive Pricing</h3>
+                    <p>Cost-effective wholesale pricing tailored for business needs.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Reliable & Timely Delivery</h3>
+                    <p>Consistent supply with dependable logistics to keep your business running smoothly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 
+        CONTACT SECTION
+        A contact section at the bottom.
+    -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p class="contact-intro">
+                Get in touch with us for your wholesale grocery needs. We're here to help!
+            </p>
+            <div class="contact-grid">
+                <!-- 
+                    Phone contact card with dial icon.
+                -->
+                <div class="contact-item">
+                    <div class="contact-icon phone-icon">
+                        <!-- 
+                            Phone icon using Unicode character.
+                            This creates a visual dial/phone symbol.
+                        -->
+                        📞
+                    </div>
+                    <h3>Call Us</h3>
+                    <p>
+                        <a href="tel:+918971378980" class="contact-link">
+                            <!-- 
+                                tel: link allows users to call directly from mobile devices.
+                                +91 is the country code for India.
+                            -->
+                            +91 8971378980
+                        </a>
+                    </p>
+                </div>
+                
+                <!-- 
+                    Email contact card with mail icon.
+                -->
+                <div class="contact-item">
+                    <div class="contact-icon email-icon">
+                        <!-- 
+                            Email icon using Unicode character.
+                        -->
+                        ✉️
+                    </div>
+                    <h3>Email Us</h3>
+                    <p>
+                        <a href="mailto:Shashank6804@gmail.com" class="contact-link">
+                            <!-- 
+                                mailto: link opens the user's email client.
+                            -->
+                            Shashank6804@gmail.com
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 
+        FOOTER
+        The footer appears at the bottom of the page.
+        It typically contains copyright information and links.
+    -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Sri Annapoorneshwari Enterprises. All rights reserved.</p>
+            <!-- 
+                &copy; is an HTML entity that displays the copyright symbol ©.
+            -->
+        </div>
+    </footer>
+    
+    <!-- 
+        Link to our external JavaScript file.
+        We place it at the end of the body so the page loads first,
+        then JavaScript executes. This improves page load performance.
+    -->
+    <script src="js/script.js"></script>
+</body>
+</html>
+
